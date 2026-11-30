@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3776AB&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Caio+Grimm+%F0%9F%91%8B;Analista+de+Suporte+de+TI+PL;Python+%C2%B7+PHP+%C2%B7+Automa%C3%A7%C3%A3o+industrial" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3776AB&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Caio+Grimm+%F0%9F%91%8B;Analista+de+Desenvolvimento+Jr;Python+%C2%B7+TypeScript+%C2%B7+PHP+%C2%B7+C%23;Automa%C3%A7%C3%A3o+industrial+%26+integra%C3%A7%C3%B5es" alt="Typing SVG" />
 
 <p>
   <a href="https://www.linkedin.com/in/caio-grimm-05939018a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -15,20 +15,22 @@
 ### 🧑‍💻 Sobre mim
 
 - 🎓 Estudante de **Ciência da Computação** na **UFAM** (7º período)
-- 🏭 **Analista de Suporte de TI Pleno** na **Salcomp**, em Manaus/AM
-- ⚙️ Desenvolvo ferramentas internas e integrações com as **APIs do sistema MES**, automatizando processos da fábrica
-- 🐍 Programo principalmente em **Python** e **PHP**
-- 🌐 Também trabalho com **HTML**, **CSS** e um pouco de **JavaScript/TypeScript**
-- 🖧 Mais de 5 anos de experiência com infraestrutura, redes, Windows Server e virtualização (Proxmox)
+- 💻 **Analista de Desenvolvimento Jr** (*IT Development Analyst Jr*) na **Salcomp**, em Manaus/AM
+- 📈 Promovido de **Analista de Suporte de TI Pleno** — as ferramentas que eu criava para resolver problemas do dia a dia viraram minha função principal
+- ⚙️ Desenvolvo sistemas internos e integrações com **APIs internas** (como as do sistema **MES**), automatizando processos da fábrica
+- 🐍 Programo principalmente em **Python**, **TypeScript/React** e **PHP**, com projetos também em **C#**
+- 🖧 Mais de 5 anos de experiência com infraestrutura, redes, Windows Server e virtualização (Proxmox), o que me ajuda a construir software que roda bem em produção
 
 ---
 
 ### 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,php,html,css,js,ts&theme=dark" alt="Linguagens"/>
+  <img src="https://skillicons.dev/icons?i=python,ts,react,php,cs,js,html,css&theme=dark" alt="Linguagens"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,qt,git,github,linux,windows,vscode&theme=dark" alt="Ferramentas"/>
+  <img src="https://skillicons.dev/icons?i=fastapi,vite,tailwind,redis,sqlite,mysql,postgres,qt&theme=dark" alt="Frameworks"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,windows,vscode&theme=dark" alt="Ferramentas"/>
 </p>
 
 <details>
@@ -54,7 +56,7 @@
 | 📊 **Relatórios e dados** | Geradores de relatórios automáticos, rateios, análise em Jupyter |
 | 🖥️ **Ferramentas de TI** | Monitoramento e auto-remediação de processos, descoberta de rede L2/L3, integração com Zabbix |
 | 🪟 **Apps desktop** | Aplicações com Tkinter e PyQt6 |
-| 🌐 **Web** | Projetos com PHP, HTML/CSS e JavaScript |
+| 🌐 **Sistemas web** | Dashboards e APIs com React + TypeScript, FastAPI e PHP |
 
 ---
 
@@ -66,7 +68,7 @@
 <td colspan="2" valign="top">
 
 #### 💰 Finance Dashboard
-Sistema de **controle financeiro** para lançamentos de pagamentos a fornecedores: integração com o **SAP** para importar e sincronizar POs, controle de **saldo por item da PO**, catálogo automático de notas fiscais, **lembretes mensais com calendário** e migração de bancos legados.
+Sistema de **controle financeiro** para lançamentos de pagamentos a fornecedores: integração com uma **API interna** para importar e sincronizar POs, controle de **saldo por item da PO**, catálogo automático de notas fiscais, **lembretes mensais com calendário** e migração de bancos legados.
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -74,7 +76,6 @@ Sistema de **controle financeiro** para lançamentos de pagamentos a fornecedore
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=flat-square&logo=sap&logoColor=white)
 
 </td>
 </tr>
