@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:bc8cff&height=140&section=header" alt="" width="100%" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3776AB&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Caio+Grimm+%F0%9F%91%8B;Analista+de+Desenvolvimento+Jr;Python+%C2%B7+TypeScript+%C2%B7+PHP+%C2%B7+C%23;Automa%C3%A7%C3%A3o+industrial+%26+integra%C3%A7%C3%B5es" alt="Typing SVG" />
 
 <p>
@@ -149,8 +151,21 @@ Automações para a fábrica: **monitoramento de pallets**, atualização de pes
 
 ---
 
+### 📊 Estatísticas
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=CaioGrimm&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioGrimm&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+
+</div>
+
+---
+
 <div align="center">
 
 💬 Aberto a novas conexões e projetos — vamos conversar!
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:bc8cff&height=100&section=footer" alt="" width="100%" />
